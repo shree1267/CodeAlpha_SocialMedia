@@ -1,0 +1,15 @@
+{
+  "name": "codealpha-social-media",
+  "version": "1.0.0",
+  "description": "Mini social media platform: profiles, posts, comments, likes and follows",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "bcryptjs": "^2.4.3",
+    "express-session": "^1.18.0",
+    "uuid": "^9.0.1"
+  }
+}

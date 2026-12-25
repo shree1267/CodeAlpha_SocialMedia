@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeAlpha Social</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Auth screen -->
+  <section id="auth-view" class="auth-view hidden">
+    <div class="auth-card">
+      <div class="brand-large">CodeAlpha<span>Social</span></div>
+      <p class="tagline">Share moments. Follow friends. Connect.</p>
+      <div class="tabs">
+        <button class="tab active" data-mode="login">Log in</button>
+        <button class="tab" data-mode="signup">Sign up</button>
+      </div>
+      <form id="auth-form">
+        <input type="text" id="auth-username" placeholder="Username" autocomplete="username" required />
+        <input type="text" id="auth-display" placeholder="Display name (optional)" class="signup-only hidden" />
+        <input type="password" id="auth-password" placeholder="Password" autocomplete="current-password" required />
+        <button type="submit" class="btn primary full" id="auth-submit">Log in</button>
+        <p class="error" id="auth-error"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Main app -->
+  <div id="app-view" class="app-view hidden">
+    <header class="topbar">
+      <div class="brand" id="brand-home">CodeAlpha<span>Social</span></div>
+      <nav class="nav">
+        <button class="nav-btn active" data-view="feed">Home</button>
+        <button class="nav-btn" data-view="explore">Explore</button>
+        <button class="nav-btn" id="nav-profile">Profile</button>
+        <button class="btn ghost small" id="logout-btn">Log out</button>
+      </nav>
+    </header>
+
+    <main class="container">
+      <!-- Composer -->
+      <section class="composer card">
+        <div class="avatar" id="composer-avatar"></div>
+        <div class="composer-body">
+          <textarea id="post-text" placeholder="What's happening?" maxlength="280"></textarea>
+          <div class="composer-footer">
+            <span class="counter"><span id="char-count">0</span>/280</span>
+            <button class="btn primary" id="post-btn">Post</button>
+          </div>
+        </div>
+      </section>
+
+      <div id="feed"></div>
+
+      <!-- Profile view -->
+      <section id="profile-view" class="hidden"></section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
